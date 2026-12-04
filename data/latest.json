@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schema_version": "2.0.0",
-    "generated_at_utc": "2026-12-04T21:10:03.159478+00:00",
-    "generated_at": "2026-12-04T18:10:03.159475-03:00",
+    "generated_at_utc": "2026-12-04T21:15:03.138652+00:00",
+    "generated_at": "2026-12-04T18:15:03.138649-03:00",
     "session_date": "2026-12-04",
     "business_date": "2026-12-04",
     "data_source": "yfinance",
@@ -15,7 +15,7 @@
     "cdi_rate_annual": 0.1365,
     "workdays_per_year": 252,
     "engine_version": "2.0.0",
-    "checksum": "9fe564a5676f6f7c4abb0e15c810d81b89a520b1e7c5fbc1e7a7ba9f7335dd62",
+    "checksum": "292cb214a115652118513a995e5c081dee3c3fc9346b1095b5b0d2ce0cce2b8d",
     "active_maturity": {
       "maturity_date": "2026-12-18",
       "days_to_maturity_du": 10,
@@ -1023,12 +1023,12 @@
         "phibo_1618": 28.43,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "VALE3",
       "spot_price": 58.41,
-      "trend_signal": "BAIXA",
+      "trend_signal": "NEUTRO",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 54.61,
       "gatilho_entrada": null,
@@ -2023,13 +2023,13 @@
         "phibo_1618": 37.69,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "ITUB4",
       "spot_price": 40.8,
-      "trend_signal": "ALTA",
-      "phase": "A_CAMINHO",
+      "trend_signal": "BAIXA",
+      "phase": "AGUARDANDO",
       "suporte_fibonacci": 39.25,
       "gatilho_entrada": null,
       "stop_loss": null,
@@ -3023,12 +3023,12 @@
         "phibo_1618": 59.03,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "BBDC4",
       "spot_price": 14.36,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 13.56,
       "gatilho_entrada": null,
@@ -4023,12 +4023,12 @@
         "phibo_1618": 7.75,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "BBAS3",
       "spot_price": 15.28,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 14.02,
       "gatilho_entrada": null,
@@ -5023,13 +5023,13 @@
         "phibo_1618": 5.89,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "B3SA3",
       "spot_price": 15.52,
-      "trend_signal": "ALTA",
-      "phase": "A_CAMINHO",
+      "trend_signal": "BAIXA",
+      "phase": "AGUARDANDO",
       "suporte_fibonacci": 13.9,
       "gatilho_entrada": null,
       "stop_loss": null,
@@ -6023,13 +6023,13 @@
         "phibo_1618": 4.14,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "ITSA4",
       "spot_price": 13.43,
-      "trend_signal": "ALTA",
-      "phase": "A_CAMINHO",
+      "trend_signal": "BAIXA",
+      "phase": "AGUARDANDO",
       "suporte_fibonacci": 12.85,
       "gatilho_entrada": null,
       "stop_loss": null,
@@ -7023,7 +7023,7 @@
         "phibo_1618": 19.35,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "BBSE3",
@@ -8023,20 +8023,20 @@
         "phibo_1618": 30.23,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "SANB11",
       "spot_price": 27.24,
-      "trend_signal": "ALTA",
-      "phase": "A_CAMINHO",
+      "trend_signal": "NEUTRO",
+      "phase": "AGUARDANDO",
       "suporte_fibonacci": 26.27,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
       "stoch_k": 35.81,
       "stoch_d": 39.54,
-      "force_ema2": -815499.94,
+      "force_ema2": -815472.61,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -9023,13 +9023,13 @@
         "phibo_1618": 19.73,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "BPAC11",
       "spot_price": 57.02,
-      "trend_signal": "ALTA",
-      "phase": "A_CAMINHO",
+      "trend_signal": "NEUTRO",
+      "phase": "AGUARDANDO",
       "suporte_fibonacci": 48.76,
       "gatilho_entrada": null,
       "stop_loss": null,
@@ -10023,7 +10023,7 @@
         "phibo_1618": 26.62,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "PETR3",
@@ -11023,7 +11023,7 @@
         "phibo_1618": 79.59,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "PRIO3",
@@ -12023,13 +12023,13 @@
         "phibo_1618": 45.96,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "GGBR4",
       "spot_price": 25.56,
-      "trend_signal": "ALTA",
-      "phase": "A_CAMINHO",
+      "trend_signal": "NEUTRO",
+      "phase": "AGUARDANDO",
       "suporte_fibonacci": 24.3,
       "gatilho_entrada": null,
       "stop_loss": null,
@@ -13023,12 +13023,12 @@
         "phibo_1618": 32.56,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "CSNA3",
       "spot_price": 3.38,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 3.24,
       "gatilho_entrada": null,
@@ -14023,7 +14023,7 @@
         "phibo_1618": 0.76,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "USIM5",
@@ -14036,7 +14036,7 @@
       "alvo_2r": null,
       "stoch_k": 25.35,
       "stoch_d": 38.18,
-      "force_ema2": -139228.41,
+      "force_ema2": -139236.41,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -15023,7 +15023,7 @@
         "phibo_1618": 2.55,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "SUZB3",
@@ -15036,7 +15036,7 @@
       "alvo_2r": null,
       "stoch_k": 15.7,
       "stoch_d": 13.55,
-      "force_ema2": 812874.55,
+      "force_ema2": 812863.22,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -16023,7 +16023,7 @@
         "phibo_1618": 66.31,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "ELET3",
@@ -17023,7 +17023,7 @@
         "phibo_1618": 34.88,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "CMIG4",
@@ -18023,7 +18023,7 @@
         "phibo_1618": 13.88,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "ABEV3",
@@ -19023,7 +19023,7 @@
         "phibo_1618": 18.64,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "MGLU3",
@@ -20023,12 +20023,12 @@
         "phibo_1618": 20.1,
         "confluence_verdict": "FORTE_COMPRA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "LREN3",
       "spot_price": 8.96,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 8.89,
       "gatilho_entrada": null,
@@ -21023,12 +21023,12 @@
         "phibo_1618": 4.68,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "NTCO3",
       "spot_price": 4.01,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 3.99,
       "gatilho_entrada": null,
@@ -22023,7 +22023,7 @@
         "phibo_1618": 0.57,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "RAIZ4",
@@ -23023,12 +23023,12 @@
         "phibo_1618": 44.25,
         "confluence_verdict": "FORTE_COMPRA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "RENT3",
       "spot_price": 28.6,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 28.36,
       "gatilho_entrada": null,
@@ -24023,12 +24023,12 @@
         "phibo_1618": 8.5,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "VAMO3",
       "spot_price": 2.94,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 2.45,
       "gatilho_entrada": null,
@@ -24036,7 +24036,7 @@
       "alvo_2r": null,
       "stoch_k": 45.8,
       "stoch_d": 54.56,
-      "force_ema2": -2246396.78,
+      "force_ema2": -2246388.12,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -25023,13 +25023,13 @@
         "phibo_1618": 0.01,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "JBSS3",
       "spot_price": 74.57,
-      "trend_signal": "NEUTRO",
-      "phase": "AGUARDANDO",
+      "trend_signal": "ALTA",
+      "phase": "A_CAMINHO",
       "suporte_fibonacci": 68.18,
       "gatilho_entrada": null,
       "stop_loss": null,
@@ -26023,12 +26023,12 @@
         "phibo_1618": 88.8,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "BOVA11",
       "spot_price": 167.67,
-      "trend_signal": "NEUTRO",
+      "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 165.59,
       "gatilho_entrada": null,
@@ -27023,7 +27023,7 @@
         "phibo_1618": 98.59,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     },
     {
       "ticker": "WEGE3",
@@ -28023,7 +28023,7 @@
         "phibo_1618": 60.13,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-04T18:10:03.159475-03:00"
+      "updated_at": "2026-12-04T18:15:03.138649-03:00"
     }
   ],
   "options": [
