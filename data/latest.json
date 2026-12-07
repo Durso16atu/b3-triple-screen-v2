@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schema_version": "2.0.0",
-    "generated_at_utc": "2026-12-07T21:15:03.363387+00:00",
-    "generated_at": "2026-12-07T18:15:03.363383-03:00",
+    "generated_at_utc": "2026-12-07T21:20:03.860664+00:00",
+    "generated_at": "2026-12-07T18:20:03.860660-03:00",
     "session_date": "2026-12-07",
     "business_date": "2026-12-07",
     "data_source": "yfinance",
@@ -15,7 +15,7 @@
     "cdi_rate_annual": 0.1365,
     "workdays_per_year": 252,
     "engine_version": "2.0.0",
-    "checksum": "53525625ee941182b0eb58347e5549bcfee5179ec19b01e1d075f61ae4c65d1b",
+    "checksum": "bf89fefc63bc296f8967393f7cc93fcc24529055729d1634c1a7f68f0e4acd26",
     "active_maturity": {
       "maturity_date": "2026-12-18",
       "days_to_maturity_du": 9,
@@ -1023,7 +1023,7 @@
         "phibo_1618": 28.43,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "VALE3",
@@ -1036,7 +1036,7 @@
       "alvo_2r": null,
       "stoch_k": 43.28,
       "stoch_d": 35.2,
-      "force_ema2": -537664.15,
+      "force_ema2": -537624.15,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -2023,7 +2023,7 @@
         "phibo_1618": 37.69,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "ITUB4",
@@ -3023,7 +3023,7 @@
         "phibo_1618": 58.67,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "BBDC4",
@@ -4023,7 +4023,7 @@
         "phibo_1618": 7.75,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "BBAS3",
@@ -5023,20 +5023,20 @@
         "phibo_1618": 5.89,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "B3SA3",
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 13.9,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 39.97,
-      "stoch_d": 46.06,
-      "force_ema2": -3696003.06,
+      "stoch_k": 39.9,
+      "stoch_d": 46.04,
+      "force_ema2": -3835673.45,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -5989,7 +5989,7 @@
           "open": 15.71,
           "high": 16.12,
           "low": 15.36,
-          "close": 15.58,
+          "close": 15.57,
           "ema13": 15.75,
           "mima17": 15.84,
           "mima72": 17.41,
@@ -6023,7 +6023,7 @@
         "phibo_1618": 4.14,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "ITSA4",
@@ -7023,20 +7023,20 @@
         "phibo_1618": 9.54,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "BBSE3",
-      "spot_price": 35.49,
+      "spot_price": 35.46,
       "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 35.43,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 1.25,
-      "stoch_d": 8.69,
-      "force_ema2": -860309.39,
+      "stoch_k": 0.93,
+      "stoch_d": 8.58,
+      "force_ema2": -978019.78,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -7989,9 +7989,9 @@
           "open": 35.78,
           "high": 36.03,
           "low": 35.43,
-          "close": 35.49,
-          "ema13": 36.74,
-          "mima17": 37.58,
+          "close": 35.46,
+          "ema13": 36.73,
+          "mima17": 37.57,
           "mima72": 39.83,
           "mima144": 38.12,
           "mima305": 35.21,
@@ -8023,20 +8023,20 @@
         "phibo_1618": 29.92,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "SANB11",
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "trend_signal": "NEUTRO",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 26.27,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 32.01,
-      "stoch_d": 37.07,
-      "force_ema2": -174639.09,
+      "stoch_k": 34.14,
+      "stoch_d": 37.78,
+      "force_ema2": 126796.53,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -8989,21 +8989,21 @@
           "open": 27.15,
           "high": 27.57,
           "low": 27.04,
-          "close": 27.35,
-          "ema13": 27.58,
-          "mima17": 27.41,
-          "mima72": 28.13,
+          "close": 27.49,
+          "ema13": 27.6,
+          "mima17": 27.43,
+          "mima72": 28.14,
           "mima144": 28.93,
           "mima305": 28.08,
           "pv_support": 28.91,
           "pc_resist": 25.17,
-          "smart_upper": 27.35,
-          "smart_lower": 27.35
+          "smart_upper": 27.49,
+          "smart_lower": 27.49
         }
       ],
       "phicube": {
-        "mima_alignment_score": 1,
-        "mima_fan_state": "LEQUE_BAIXA",
+        "mima_alignment_score": 2,
+        "mima_fan_state": "CONSOLIDACAO",
         "grande_tacada_aligned": false,
         "santo_17_state": "NEUTRO",
         "santo_72_state": "BAIXA",
@@ -9011,8 +9011,8 @@
         "pv_pc_rule": "NEUTRO",
         "caiu_comprou_72": 28.91,
         "levantou_cortou_72": 25.17,
-        "smart_ma_upper": 27.35,
-        "smart_ma_lower": 27.35,
+        "smart_ma_upper": 27.49,
+        "smart_ma_lower": 27.49,
         "psbanda_state": "VENDA",
         "difusor_state": "ALTA",
         "phibo_direction": "BAIXA",
@@ -9023,7 +9023,7 @@
         "phibo_1618": 19.73,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "BPAC11",
@@ -10023,7 +10023,7 @@
         "phibo_1618": 26.62,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "PETR3",
@@ -11023,7 +11023,7 @@
         "phibo_1618": 79.59,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "PRIO3",
@@ -12023,7 +12023,7 @@
         "phibo_1618": 45.96,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "GGBR4",
@@ -13023,7 +13023,7 @@
         "phibo_1618": 32.56,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "CSNA3",
@@ -14023,7 +14023,7 @@
         "phibo_1618": 0.71,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "USIM5",
@@ -14036,7 +14036,7 @@
       "alvo_2r": null,
       "stoch_k": 18.95,
       "stoch_d": 26.66,
-      "force_ema2": -610642.76,
+      "force_ema2": -610636.76,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -15023,20 +15023,20 @@
         "phibo_1618": 2.55,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "SUZB3",
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "trend_signal": "NEUTRO",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 50.42,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 25.1,
-      "stoch_d": 17.75,
-      "force_ema2": -161681.81,
+      "stoch_k": 25.81,
+      "stoch_d": 17.98,
+      "force_ema2": 156272.91,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -15989,16 +15989,16 @@
           "open": 52.4,
           "high": 53.1,
           "low": 51.22,
-          "close": 52.22,
-          "ema13": 52.93,
-          "mima17": 53.81,
+          "close": 52.34,
+          "ema13": 52.95,
+          "mima17": 53.82,
           "mima72": 46.8,
           "mima144": 45.04,
           "mima305": 47.41,
           "pv_support": 53.09,
           "pc_resist": 44.0,
-          "smart_upper": 52.22,
-          "smart_lower": 52.22
+          "smart_upper": 52.34,
+          "smart_lower": 52.34
         }
       ],
       "phicube": {
@@ -16011,8 +16011,8 @@
         "pv_pc_rule": "PV_PROIBIDO_VENDER",
         "caiu_comprou_72": 53.09,
         "levantou_cortou_72": 44.0,
-        "smart_ma_upper": 52.22,
-        "smart_ma_lower": 52.22,
+        "smart_ma_upper": 52.34,
+        "smart_ma_lower": 52.34,
         "psbanda_state": "NEUTRO",
         "difusor_state": "ALTA",
         "phibo_direction": "ALTA",
@@ -16023,7 +16023,7 @@
         "phibo_1618": 66.31,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "ELET3",
@@ -17023,7 +17023,7 @@
         "phibo_1618": 34.88,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "CMIG4",
@@ -18023,20 +18023,20 @@
         "phibo_1618": 13.88,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "ABEV3",
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "trend_signal": "ALTA",
       "phase": "A_CAMINHO",
       "suporte_fibonacci": 15.99,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 46.82,
-      "stoch_d": 35.71,
-      "force_ema2": 1835071.71,
+      "stoch_k": 46.51,
+      "stoch_d": 35.61,
+      "force_ema2": 1648930.78,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -18989,7 +18989,7 @@
           "open": 16.3,
           "high": 16.4,
           "low": 16.18,
-          "close": 16.25,
+          "close": 16.24,
           "ema13": 16.03,
           "mima17": 16.01,
           "mima72": 16.24,
@@ -18997,8 +18997,8 @@
           "mima305": 14.69,
           "pv_support": 16.43,
           "pc_resist": 14.92,
-          "smart_upper": 16.25,
-          "smart_lower": 16.25
+          "smart_upper": 16.24,
+          "smart_lower": 16.24
         }
       ],
       "phicube": {
@@ -19011,8 +19011,8 @@
         "pv_pc_rule": "NEUTRO",
         "caiu_comprou_72": 16.43,
         "levantou_cortou_72": 14.92,
-        "smart_ma_upper": 16.25,
-        "smart_ma_lower": 16.25,
+        "smart_ma_upper": 16.24,
+        "smart_ma_lower": 16.24,
         "psbanda_state": "COMPRA",
         "difusor_state": "ALTA",
         "phibo_direction": "ALTA",
@@ -19023,7 +19023,7 @@
         "phibo_1618": 18.64,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "MGLU3",
@@ -20023,20 +20023,20 @@
         "phibo_1618": 20.04,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "LREN3",
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 8.77,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 6.55,
-      "stoch_d": 16.33,
-      "force_ema2": -2616189.4,
+      "stoch_k": 6.24,
+      "stoch_d": 16.23,
+      "force_ema2": -2895527.0,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -20989,7 +20989,7 @@
           "open": 9.0,
           "high": 9.26,
           "low": 8.77,
-          "close": 8.9,
+          "close": 8.88,
           "ema13": 9.48,
           "mima17": 9.38,
           "mima72": 11.06,
@@ -21023,7 +21023,7 @@
         "phibo_1618": 4.68,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "NTCO3",
@@ -22023,7 +22023,7 @@
         "phibo_1618": 0.55,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "RAIZ4",
@@ -23023,7 +23023,7 @@
         "phibo_1618": 44.25,
         "confluence_verdict": "FORTE_COMPRA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "RENT3",
@@ -24023,20 +24023,20 @@
         "phibo_1618": 8.5,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "VAMO3",
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 2.45,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 43.36,
-      "stoch_d": 47.79,
-      "force_ema2": -778800.01,
+      "stoch_k": 43.09,
+      "stoch_d": 47.7,
+      "force_ema2": -940398.52,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -24989,7 +24989,7 @@
           "open": 2.94,
           "high": 3.12,
           "low": 2.9,
-          "close": 2.94,
+          "close": 2.93,
           "ema13": 2.99,
           "mima17": 3.05,
           "mima72": 3.4,
@@ -25023,20 +25023,20 @@
         "phibo_1618": 0.01,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "JBSS3",
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "trend_signal": "ALTA",
       "phase": "A_CAMINHO",
       "suporte_fibonacci": 68.18,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 75.55,
-      "stoch_d": 74.92,
-      "force_ema2": 1757015.64,
+      "stoch_k": 74.73,
+      "stoch_d": 74.65,
+      "force_ema2": 1405383.17,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -25989,16 +25989,16 @@
           "open": 74.01,
           "high": 75.68,
           "low": 72.24,
-          "close": 73.73,
-          "ema13": 71.04,
-          "mima17": 70.26,
+          "close": 73.5,
+          "ema13": 71.01,
+          "mima17": 70.24,
           "mima72": 69.03,
-          "mima144": 72.78,
+          "mima144": 72.77,
           "mima305": 67.91,
           "pv_support": 71.65,
           "pc_resist": 59.85,
-          "smart_upper": 73.73,
-          "smart_lower": 73.73
+          "smart_upper": 73.5,
+          "smart_lower": 73.5
         }
       ],
       "phicube": {
@@ -26011,8 +26011,8 @@
         "pv_pc_rule": "PV_PROIBIDO_VENDER",
         "caiu_comprou_72": 71.65,
         "levantou_cortou_72": 59.85,
-        "smart_ma_upper": 73.73,
-        "smart_ma_lower": 73.73,
+        "smart_ma_upper": 73.5,
+        "smart_ma_lower": 73.5,
         "psbanda_state": "COMPRA",
         "difusor_state": "ALTA",
         "phibo_direction": "ALTA",
@@ -26023,7 +26023,7 @@
         "phibo_1618": 88.8,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "BOVA11",
@@ -27023,20 +27023,20 @@
         "phibo_1618": 98.59,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     },
     {
       "ticker": "WEGE3",
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "trend_signal": "NEUTRO",
       "phase": "AGUARDANDO",
       "suporte_fibonacci": 48.4,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 24.37,
-      "stoch_d": 18.88,
-      "force_ema2": -154648.22,
+      "stoch_k": 24.44,
+      "stoch_d": 18.91,
+      "force_ema2": -424068.35,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -27989,7 +27989,7 @@
           "open": 49.66,
           "high": 50.18,
           "low": 48.84,
-          "close": 49.09,
+          "close": 49.1,
           "ema13": 49.7,
           "mima17": 50.05,
           "mima72": 49.48,
@@ -27997,8 +27997,8 @@
           "mima305": 45.81,
           "pv_support": 50.37,
           "pc_resist": 43.66,
-          "smart_upper": 49.09,
-          "smart_lower": 49.09
+          "smart_upper": 49.1,
+          "smart_lower": 49.1
         }
       ],
       "phicube": {
@@ -28011,8 +28011,8 @@
         "pv_pc_rule": "NEUTRO",
         "caiu_comprou_72": 50.37,
         "levantou_cortou_72": 43.66,
-        "smart_ma_upper": 49.09,
-        "smart_ma_lower": 49.09,
+        "smart_ma_upper": 49.1,
+        "smart_ma_lower": 49.1,
         "psbanda_state": "NEUTRO",
         "difusor_state": "BAIXA",
         "phibo_direction": "ALTA",
@@ -28023,7 +28023,7 @@
         "phibo_1618": 60.13,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-07T18:15:03.363383-03:00"
+      "updated_at": "2026-12-07T18:20:03.860660-03:00"
     }
   ],
   "options": [
@@ -29524,27 +29524,27 @@
       }
     },
     {
-      "symbol": "B3SAL2",
+      "symbol": "B3SAL150",
       "underlying_ticker": "B3SA3",
       "type": "CALL",
-      "style": "EUROPEAN",
-      "strike": 14.27,
+      "style": "AMERICAN",
+      "strike": 14.02,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
-      "market_price": 0.85,
-      "theoretical_price": 1.4094,
-      "iv": 0.3454,
-      "num_trades": 17,
-      "financial_volume": 70926.0,
-      "has_market_maker": false,
+      "spot_price": 15.57,
+      "market_price": 1.0,
+      "theoretical_price": 1.6325,
+      "iv": 0.3453,
+      "num_trades": 25,
+      "financial_volume": 136383.0,
+      "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.9262,
-        "gamma": 0.1374,
-        "theta_du": -0.0144,
-        "vega": 0.4115,
-        "rho": 0.4651
+        "delta": 0.9563,
+        "gamma": 0.0911,
+        "theta_du": -0.0117,
+        "vega": 0.2723,
+        "rho": 0.4735
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29559,20 +29559,20 @@
       "strike": 14.52,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "market_price": 0.74,
-      "theoretical_price": 1.1951,
+      "theoretical_price": 1.1864,
       "iv": 0.3589,
       "num_trades": 70,
       "financial_volume": 305658.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.8729,
-        "gamma": 0.1971,
-        "theta_du": -0.0185,
-        "vega": 0.6132,
-        "rho": 0.443
+        "delta": 0.8709,
+        "gamma": 0.1993,
+        "theta_du": -0.0186,
+        "vega": 0.6194,
+        "rho": 0.4419
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29587,20 +29587,20 @@
       "strike": 15.02,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "market_price": 0.54,
-      "theoretical_price": 0.8137,
+      "theoretical_price": 0.8064,
       "iv": 0.3721,
       "num_trades": 75,
       "financial_volume": 124429.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.7326,
-        "gamma": 0.3003,
-        "theta_du": -0.0259,
-        "vega": 0.9688,
-        "rho": 0.3786
+        "delta": 0.7296,
+        "gamma": 0.3022,
+        "theta_du": -0.026,
+        "vega": 0.9736,
+        "rho": 0.3769
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29615,20 +29615,20 @@
       "strike": 15.52,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "market_price": 0.39,
-      "theoretical_price": 0.5182,
+      "theoretical_price": 0.5126,
       "iv": 0.3846,
       "num_trades": 185,
       "financial_volume": 133394.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.5605,
-        "gamma": 0.3482,
+        "delta": 0.557,
+        "gamma": 0.3489,
         "theta_du": -0.0297,
-        "vega": 1.1611,
-        "rho": 0.2934
+        "vega": 1.1619,
+        "rho": 0.2914
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29643,20 +29643,20 @@
       "strike": 16.02,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "market_price": 0.25,
-      "theoretical_price": 0.2879,
+      "theoretical_price": 0.2841,
       "iv": 0.3768,
       "num_trades": 18,
       "financial_volume": 11856.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.3854,
-        "gamma": 0.3447,
-        "theta_du": -0.027,
-        "vega": 1.1258,
-        "rho": 0.2042
+        "delta": 0.3819,
+        "gamma": 0.344,
+        "theta_du": -0.0269,
+        "vega": 1.1221,
+        "rho": 0.2022
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29671,20 +29671,20 @@
       "strike": 16.52,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "market_price": 0.19,
-      "theoretical_price": 0.1688,
+      "theoretical_price": 0.1663,
       "iv": 0.4002,
       "num_trades": 43,
       "financial_volume": 48824.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.2494,
-        "gamma": 0.2693,
-        "theta_du": -0.0228,
-        "vega": 0.9344,
-        "rho": 0.1327
+        "delta": 0.2467,
+        "gamma": 0.268,
+        "theta_du": -0.0227,
+        "vega": 0.9285,
+        "rho": 0.1312
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29699,20 +29699,20 @@
       "strike": 16.77,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "market_price": 0.15,
-      "theoretical_price": 0.1172,
+      "theoretical_price": 0.1153,
       "iv": 0.3972,
       "num_trades": 22,
       "financial_volume": 14177.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.1888,
-        "gamma": 0.2312,
-        "theta_du": -0.0189,
-        "vega": 0.7959,
-        "rho": 0.1009
+        "delta": 0.1865,
+        "gamma": 0.2296,
+        "theta_du": -0.0188,
+        "vega": 0.7894,
+        "rho": 0.0996
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29727,20 +29727,20 @@
       "strike": 17.27,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 15.58,
+      "spot_price": 15.57,
       "market_price": 0.11,
-      "theoretical_price": 0.0631,
+      "theoretical_price": 0.062,
       "iv": 0.413,
       "num_trades": 8,
       "financial_volume": 1629.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.1109,
-        "gamma": 0.1555,
-        "theta_du": -0.0133,
-        "vega": 0.5567,
-        "rho": 0.0594
+        "delta": 0.1093,
+        "gamma": 0.154,
+        "theta_du": -0.0131,
+        "vega": 0.5508,
+        "rho": 0.0586
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -29979,20 +29979,20 @@
       "strike": 34.2,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
+      "spot_price": 35.46,
       "market_price": 4.37,
-      "theoretical_price": 1.5868,
+      "theoretical_price": 1.5618,
       "iv": 0.2326,
       "num_trades": 11,
       "financial_volume": 4785.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.8335,
-        "gamma": 0.16,
-        "theta_du": -0.0361,
-        "vega": 1.6743,
-        "rho": 0.9999
+        "delta": 0.8287,
+        "gamma": 0.1631,
+        "theta_du": -0.0364,
+        "vega": 1.7041,
+        "rho": 0.9937
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30007,20 +30007,20 @@
       "strike": 36.2,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
+      "spot_price": 35.46,
       "market_price": 4.25,
-      "theoretical_price": 0.5267,
+      "theoretical_price": 0.5148,
       "iv": 0.2851,
       "num_trades": 13,
       "financial_volume": 25658.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.399,
-        "gamma": 0.2019,
-        "theta_du": -0.0489,
-        "vega": 2.5895,
-        "rho": 0.487
+        "delta": 0.393,
+        "gamma": 0.2012,
+        "theta_du": -0.0486,
+        "vega": 2.5766,
+        "rho": 0.4793
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30028,23 +30028,23 @@
       }
     },
     {
-      "symbol": "BBSEL366",
+      "symbol": "BBSEL365",
       "underlying_ticker": "BBSE3",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 36.6,
+      "strike": 36.5,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
-      "market_price": 0.27,
-      "theoretical_price": 0.268,
+      "spot_price": 35.46,
+      "market_price": 0.29,
+      "theoretical_price": 0.2867,
       "iv": 0.2326,
       "greeks": {
-        "delta": 0.2827,
-        "gamma": 0.2168,
-        "theta_du": -0.0346,
-        "vega": 2.2684,
-        "rho": 0.3488
+        "delta": 0.2975,
+        "gamma": 0.2222,
+        "theta_du": -0.0356,
+        "vega": 2.321,
+        "rho": 0.3665
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30059,16 +30059,16 @@
       "strike": 37.0,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
-      "market_price": 0.18,
-      "theoretical_price": 0.1766,
+      "spot_price": 35.46,
+      "market_price": 0.17,
+      "theoretical_price": 0.1706,
       "iv": 0.2326,
       "greeks": {
-        "delta": 0.2055,
-        "gamma": 0.1824,
-        "theta_du": -0.0282,
-        "vega": 1.9086,
-        "rho": 0.2542
+        "delta": 0.2001,
+        "gamma": 0.1797,
+        "theta_du": -0.0276,
+        "vega": 1.8767,
+        "rho": 0.2473
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30083,16 +30083,16 @@
       "strike": 37.3,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
-      "market_price": 0.13,
-      "theoretical_price": 0.1261,
+      "spot_price": 35.46,
+      "market_price": 0.12,
+      "theoretical_price": 0.1214,
       "iv": 0.2326,
       "greeks": {
-        "delta": 0.1573,
-        "gamma": 0.1542,
-        "theta_du": -0.0233,
-        "vega": 1.6136,
-        "rho": 0.1948
+        "delta": 0.1527,
+        "gamma": 0.1514,
+        "theta_du": -0.0228,
+        "vega": 1.5811,
+        "rho": 0.189
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30107,20 +30107,20 @@
       "strike": 37.7,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
+      "spot_price": 35.46,
       "market_price": 2.91,
-      "theoretical_price": 0.0979,
+      "theoretical_price": 0.0943,
       "iv": 0.2482,
       "num_trades": 24,
       "financial_volume": 266582.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.1216,
-        "gamma": 0.1213,
-        "theta_du": -0.0203,
-        "vega": 1.3542,
-        "rho": 0.1506
+        "delta": 0.118,
+        "gamma": 0.1188,
+        "theta_du": -0.0198,
+        "vega": 1.3246,
+        "rho": 0.1461
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30135,20 +30135,20 @@
       "strike": 38.7,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
+      "spot_price": 35.46,
       "market_price": 2.14,
-      "theoretical_price": 0.0224,
+      "theoretical_price": 0.0213,
       "iv": 0.238,
       "num_trades": 12,
       "financial_volume": 64506.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0358,
-        "gamma": 0.0494,
-        "theta_du": -0.007,
-        "vega": 0.5285,
-        "rho": 0.0446
+        "delta": 0.0344,
+        "gamma": 0.0478,
+        "theta_du": -0.0067,
+        "vega": 0.5103,
+        "rho": 0.0428
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30163,20 +30163,20 @@
       "strike": 39.2,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 35.49,
+      "spot_price": 35.46,
       "market_price": 1.79,
-      "theoretical_price": 0.009,
+      "theoretical_price": 0.0085,
       "iv": 0.2326,
       "num_trades": 45,
       "financial_volume": 122289.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0163,
-        "gamma": 0.0261,
-        "theta_du": -0.0034,
-        "vega": 0.2733,
-        "rho": 0.0204
+        "delta": 0.0156,
+        "gamma": 0.0251,
+        "theta_du": -0.0032,
+        "vega": 0.262,
+        "rho": 0.0194
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30191,20 +30191,20 @@
       "strike": 24.95,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 3.03,
-      "theoretical_price": 2.5323,
+      "theoretical_price": 2.6682,
       "iv": 0.2797,
       "num_trades": 7,
       "financial_volume": 8216.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.9679,
-        "gamma": 0.0498,
-        "theta_du": -0.0177,
-        "vega": 0.3724,
-        "rho": 0.8549
+        "delta": 0.9742,
+        "gamma": 0.0413,
+        "theta_du": -0.0168,
+        "vega": 0.3116,
+        "rho": 0.8612
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30219,20 +30219,20 @@
       "strike": 26.95,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 1.13,
-      "theoretical_price": 0.5903,
+      "theoretical_price": 0.7071,
       "iv": 0.12,
       "num_trades": 4,
       "financial_volume": 2331.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.8058,
-        "gamma": 0.4434,
-        "theta_du": -0.0206,
-        "vega": 1.4215,
-        "rho": 0.766
+        "delta": 0.8616,
+        "gamma": 0.3542,
+        "theta_du": -0.0194,
+        "vega": 1.1471,
+        "rho": 0.8207
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30247,20 +30247,20 @@
       "strike": 27.95,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 1.05,
-      "theoretical_price": 0.3788,
+      "theoretical_price": 0.4351,
       "iv": 0.2813,
       "num_trades": 3,
       "financial_volume": 800.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.3837,
-        "gamma": 0.2627,
-        "theta_du": -0.0367,
-        "vega": 1.9738,
-        "rho": 0.3613
+        "delta": 0.4209,
+        "gamma": 0.2676,
+        "theta_du": -0.0382,
+        "vega": 2.0317,
+        "rho": 0.3977
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30275,20 +30275,20 @@
       "strike": 28.2,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 0.87,
-      "theoretical_price": 0.264,
+      "theoretical_price": 0.3099,
       "iv": 0.2639,
       "num_trades": 4,
       "financial_volume": 1024.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.3095,
-        "gamma": 0.2585,
-        "theta_du": -0.0313,
-        "vega": 1.8223,
-        "rho": 0.2929
+        "delta": 0.3465,
+        "gamma": 0.2692,
+        "theta_du": -0.0333,
+        "vega": 1.9172,
+        "rho": 0.3291
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30303,20 +30303,20 @@
       "strike": 29.45,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 0.51,
-      "theoretical_price": 0.0769,
+      "theoretical_price": 0.0934,
       "iv": 0.2911,
       "num_trades": 7,
       "financial_volume": 759066.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.1086,
-        "gamma": 0.1238,
-        "theta_du": -0.0166,
-        "vega": 0.9629,
-        "rho": 0.1033
+        "delta": 0.1269,
+        "gamma": 0.1375,
+        "theta_du": -0.0188,
+        "vega": 1.0807,
+        "rho": 0.1212
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30331,20 +30331,20 @@
       "strike": 30.2,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 0.3,
-      "theoretical_price": 0.0223,
+      "theoretical_price": 0.0283,
       "iv": 0.2797,
       "num_trades": 4,
       "financial_volume": 225.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.039,
-        "gamma": 0.0584,
-        "theta_du": -0.0068,
-        "vega": 0.4365,
-        "rho": 0.0373
+        "delta": 0.0479,
+        "gamma": 0.0686,
+        "theta_du": -0.0081,
+        "vega": 0.5178,
+        "rho": 0.046
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30359,20 +30359,20 @@
       "strike": 30.95,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 0.17,
-      "theoretical_price": 0.0055,
+      "theoretical_price": 0.0073,
       "iv": 0.2737,
       "num_trades": 2,
       "financial_volume": 31.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0114,
-        "gamma": 0.0211,
-        "theta_du": -0.0022,
-        "vega": 0.1547,
-        "rho": 0.011
+        "delta": 0.0147,
+        "gamma": 0.0262,
+        "theta_du": -0.0028,
+        "vega": 0.1937,
+        "rho": 0.0142
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -30387,20 +30387,20 @@
       "strike": 31.45,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 27.35,
+      "spot_price": 27.49,
       "market_price": 0.11,
-      "theoretical_price": 0.0018,
+      "theoretical_price": 0.0025,
       "iv": 0.2688,
       "num_trades": 2,
       "financial_volume": 165180.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0042,
-        "gamma": 0.0089,
-        "theta_du": -0.0008,
-        "vega": 0.0642,
-        "rho": 0.0041
+        "delta": 0.0056,
+        "gamma": 0.0115,
+        "theta_du": -0.0011,
+        "vega": 0.0837,
+        "rho": 0.0055
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32171,20 +32171,20 @@
       "strike": 47.13,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 8.21,
-      "theoretical_price": 5.4014,
+      "theoretical_price": 5.5145,
       "iv": 0.372,
       "num_trades": 3,
       "financial_volume": 24670.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.9405,
-        "gamma": 0.0322,
-        "theta_du": -0.0456,
-        "vega": 1.168,
-        "rho": 1.5611
+        "delta": 0.9443,
+        "gamma": 0.0306,
+        "theta_du": -0.0446,
+        "vega": 1.112,
+        "rho": 1.5681
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32199,20 +32199,20 @@
       "strike": 48.88,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 4.73,
-      "theoretical_price": 3.7037,
+      "theoretical_price": 3.8122,
       "iv": 0.2973,
       "num_trades": 3,
       "financial_volume": 44010.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.9008,
-        "gamma": 0.0595,
-        "theta_du": -0.0502,
-        "vega": 1.722,
-        "rho": 1.5477
+        "delta": 0.9077,
+        "gamma": 0.0563,
+        "theta_du": -0.049,
+        "vega": 1.6362,
+        "rho": 1.5607
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32227,20 +32227,20 @@
       "strike": 50.13,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 5.49,
-      "theoretical_price": 2.7228,
+      "theoretical_price": 2.8174,
       "iv": 0.32,
       "num_trades": 20,
       "financial_volume": 52708.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.7826,
-        "gamma": 0.0931,
-        "theta_du": -0.0719,
-        "vega": 2.9018,
-        "rho": 1.3624
+        "delta": 0.7936,
+        "gamma": 0.0901,
+        "theta_du": -0.0707,
+        "vega": 2.8214,
+        "rho": 1.3829
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32255,20 +32255,20 @@
       "strike": 52.63,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 3.53,
-      "theoretical_price": 1.089,
+      "theoretical_price": 1.1486,
       "iv": 0.2973,
       "num_trades": 30,
       "financial_volume": 141501.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.4881,
-        "gamma": 0.1359,
-        "theta_du": -0.0792,
-        "vega": 3.9353,
-        "rho": 0.8715
+        "delta": 0.5044,
+        "gamma": 0.1357,
+        "theta_du": -0.0799,
+        "vega": 3.9458,
+        "rho": 0.9019
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32283,20 +32283,20 @@
       "strike": 53.63,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 2.86,
-      "theoretical_price": 0.6672,
+      "theoretical_price": 0.7106,
       "iv": 0.2909,
       "num_trades": 23,
       "financial_volume": 77195.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.3542,
-        "gamma": 0.1296,
-        "theta_du": -0.0696,
-        "vega": 3.671,
-        "rho": 0.6367
+        "delta": 0.3698,
+        "gamma": 0.1312,
+        "theta_du": -0.0711,
+        "vega": 3.7341,
+        "rho": 0.6659
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32311,20 +32311,20 @@
       "strike": 54.63,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 2.33,
-      "theoretical_price": 0.404,
+      "theoretical_price": 0.4338,
       "iv": 0.2946,
       "num_trades": 130,
       "financial_volume": 342099.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.2419,
-        "gamma": 0.1074,
-        "theta_du": -0.0569,
-        "vega": 3.0808,
-        "rho": 0.4366
+        "delta": 0.2549,
+        "gamma": 0.1102,
+        "theta_du": -0.0589,
+        "vega": 3.1756,
+        "rho": 0.461
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32332,27 +32332,47 @@
       }
     },
     {
-      "symbol": "SUZBL560",
+      "symbol": "SUZBL554",
       "underlying_ticker": "SUZB3",
       "type": "CALL",
-      "style": "AMERICAN",
-      "strike": 55.63,
+      "style": "EUROPEAN",
+      "strike": 55.4,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
-      "market_price": 1.79,
-      "theoretical_price": 0.2048,
-      "iv": 0.2859,
-      "num_trades": 56,
-      "financial_volume": 181702.0,
-      "has_market_maker": true,
-      "is_real_b3_ticker": true,
+      "spot_price": 52.34,
+      "market_price": 0.29,
+      "theoretical_price": 0.2867,
+      "iv": 0.2973,
       "greeks": {
-        "delta": 0.1448,
-        "gamma": 0.0807,
-        "theta_du": -0.0388,
-        "vega": 2.2467,
-        "rho": 0.2626
+        "delta": 0.1835,
+        "gamma": 0.0903,
+        "theta_du": -0.0478,
+        "vega": 2.6272,
+        "rho": 0.3328
+      },
+      "actuarial_checks": {
+        "intrinsic_bound_ok": true,
+        "parity_violation_brl": 0.0
+      }
+    },
+    {
+      "symbol": "SUZBL562",
+      "underlying_ticker": "SUZB3",
+      "type": "CALL",
+      "style": "EUROPEAN",
+      "strike": 56.2,
+      "maturity_date": "2026-12-18",
+      "du": 9,
+      "spot_price": 52.34,
+      "market_price": 0.18,
+      "theoretical_price": 0.1757,
+      "iv": 0.2973,
+      "greeks": {
+        "delta": 0.1236,
+        "gamma": 0.0695,
+        "theta_du": -0.0357,
+        "vega": 2.0201,
+        "rho": 0.2248
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32363,20 +32383,24 @@
       "symbol": "SUZBL566",
       "underlying_ticker": "SUZB3",
       "type": "CALL",
-      "style": "EUROPEAN",
-      "strike": 56.6,
+      "style": "AMERICAN",
+      "strike": 56.63,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
-      "market_price": 0.12,
-      "theoretical_price": 0.1239,
-      "iv": 0.2973,
+      "spot_price": 52.34,
+      "market_price": 1.41,
+      "theoretical_price": 0.1196,
+      "iv": 0.2893,
+      "num_trades": 35,
+      "financial_volume": 78144.0,
+      "has_market_maker": true,
+      "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0927,
-        "gamma": 0.0566,
-        "theta_du": -0.0284,
-        "vega": 1.6381,
-        "rho": 0.1685
+        "delta": 0.0918,
+        "gamma": 0.0576,
+        "theta_du": -0.0275,
+        "vega": 1.63,
+        "rho": 0.1673
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32391,20 +32415,20 @@
       "strike": 57.63,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 1.05,
-      "theoretical_price": 0.0484,
+      "theoretical_price": 0.0537,
       "iv": 0.2852,
       "num_trades": 48,
       "financial_volume": 942823.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0429,
-        "gamma": 0.0324,
-        "theta_du": -0.0143,
-        "vega": 0.9008,
-        "rho": 0.0784
+        "delta": 0.047,
+        "gamma": 0.0348,
+        "theta_du": -0.0155,
+        "vega": 0.9706,
+        "rho": 0.0859
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32419,20 +32443,20 @@
       "strike": 61.88,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 0.31,
-      "theoretical_price": 0.0015,
+      "theoretical_price": 0.0017,
       "iv": 0.2975,
       "num_trades": 21,
       "financial_volume": 18935.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0018,
-        "gamma": 0.002,
-        "theta_du": -0.0008,
-        "vega": 0.0572,
-        "rho": 0.0033
+        "delta": 0.0021,
+        "gamma": 0.0022,
+        "theta_du": -0.0009,
+        "vega": 0.0645,
+        "rho": 0.0038
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32447,20 +32471,20 @@
       "strike": 63.88,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 52.22,
+      "spot_price": 52.34,
       "market_price": 0.18,
-      "theoretical_price": 0.0003,
+      "theoretical_price": 0.0004,
       "iv": 0.3088,
       "num_trades": 6,
       "financial_volume": 1904.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0004,
-        "gamma": 0.0005,
+        "delta": 0.0005,
+        "gamma": 0.0006,
         "theta_du": -0.0002,
-        "vega": 0.0146,
-        "rho": 0.0008
+        "vega": 0.0167,
+        "rho": 0.0009
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -32987,20 +33011,20 @@
       "strike": 14.94,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 1.04,
-      "theoretical_price": 1.3794,
+      "theoretical_price": 1.3695,
       "iv": 0.1911,
       "num_trades": 26,
       "financial_volume": 148672.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.9933,
-        "gamma": 0.032,
-        "theta_du": -0.008,
-        "vega": 0.0577,
-        "rho": 0.5272
+        "delta": 0.993,
+        "gamma": 0.0334,
+        "theta_du": -0.0081,
+        "vega": 0.0601,
+        "rho": 0.527
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33015,19 +33039,19 @@
       "strike": 15.19,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 0.8,
-      "theoretical_price": 1.1293,
+      "theoretical_price": 1.1193,
       "iv": 0.12,
       "num_trades": 24,
       "financial_volume": 148606.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.9993,
-        "gamma": 0.0067,
+        "delta": 0.9992,
+        "gamma": 0.0073,
         "theta_du": -0.0077,
-        "vega": 0.0076,
+        "vega": 0.0083,
         "rho": 0.5396
       },
       "actuarial_checks": {
@@ -33043,20 +33067,20 @@
       "strike": 15.69,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 0.48,
-      "theoretical_price": 0.6487,
+      "theoretical_price": 0.6395,
       "iv": 0.1512,
       "num_trades": 27,
       "financial_volume": 37540.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.9195,
-        "gamma": 0.3217,
-        "theta_du": -0.0111,
-        "vega": 0.4587,
-        "rho": 0.5105
+        "delta": 0.9162,
+        "gamma": 0.3317,
+        "theta_du": -0.0112,
+        "vega": 0.4723,
+        "rho": 0.5086
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33071,20 +33095,20 @@
       "strike": 16.19,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 0.24,
-      "theoretical_price": 0.2692,
+      "theoretical_price": 0.2631,
       "iv": 0.1598,
       "num_trades": 14,
       "financial_volume": 24153.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.6137,
-        "gamma": 0.7796,
+        "delta": 0.6058,
+        "gamma": 0.7846,
         "theta_du": -0.0157,
-        "vega": 1.1751,
-        "rho": 0.3465
+        "vega": 1.181,
+        "rho": 0.342
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33099,16 +33123,16 @@
       "strike": 16.4,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
-      "market_price": 0.2,
-      "theoretical_price": 0.1989,
+      "spot_price": 16.24,
+      "market_price": 0.19,
+      "theoretical_price": 0.1944,
       "iv": 0.1911,
       "greeks": {
-        "delta": 0.4563,
-        "gamma": 0.6758,
-        "theta_du": -0.0169,
-        "vega": 1.2178,
-        "rho": 0.2577
+        "delta": 0.4495,
+        "gamma": 0.6749,
+        "theta_du": -0.0168,
+        "vega": 1.2146,
+        "rho": 0.2538
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33123,20 +33147,20 @@
       "strike": 16.69,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 0.15,
-      "theoretical_price": 0.1015,
+      "theoretical_price": 0.0988,
       "iv": 0.1946,
       "num_trades": 17,
       "financial_volume": 13894.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.2796,
-        "gamma": 0.563,
-        "theta_du": -0.0135,
-        "vega": 1.0331,
-        "rho": 0.1587
+        "delta": 0.274,
+        "gamma": 0.5578,
+        "theta_du": -0.0133,
+        "vega": 1.0223,
+        "rho": 0.1554
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33151,20 +33175,20 @@
       "strike": 16.94,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 0.09,
-      "theoretical_price": 0.0449,
+      "theoretical_price": 0.0434,
       "iv": 0.1876,
       "num_trades": 5,
       "financial_volume": 3395.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.1523,
-        "gamma": 0.4089,
-        "theta_du": -0.0086,
-        "vega": 0.7235,
-        "rho": 0.0868
+        "delta": 0.1483,
+        "gamma": 0.4019,
+        "theta_du": -0.0084,
+        "vega": 0.7101,
+        "rho": 0.0845
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33179,20 +33203,20 @@
       "strike": 17.19,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 0.06,
-      "theoretical_price": 0.0206,
+      "theoretical_price": 0.0198,
       "iv": 0.1911,
       "num_trades": 14,
       "financial_volume": 6345.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0789,
-        "gamma": 0.2506,
-        "theta_du": -0.0052,
-        "vega": 0.4516,
-        "rho": 0.045
+        "delta": 0.0764,
+        "gamma": 0.2448,
+        "theta_du": -0.005,
+        "vega": 0.4405,
+        "rho": 0.0436
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33207,48 +33231,20 @@
       "strike": 17.44,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 16.25,
+      "spot_price": 16.24,
       "market_price": 0.05,
-      "theoretical_price": 0.0122,
+      "theoretical_price": 0.0118,
       "iv": 0.2067,
       "num_trades": 4,
       "financial_volume": 1886.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0472,
-        "gamma": 0.1551,
-        "theta_du": -0.0036,
-        "vega": 0.3024,
-        "rho": 0.0269
-      },
-      "actuarial_checks": {
-        "intrinsic_bound_ok": true,
-        "parity_violation_brl": 0.0
-      }
-    },
-    {
-      "symbol": "ABEVL179",
-      "underlying_ticker": "ABEV3",
-      "type": "CALL",
-      "style": "AMERICAN",
-      "strike": 18.19,
-      "maturity_date": "2026-12-18",
-      "du": 9,
-      "spot_price": 16.25,
-      "market_price": 0.02,
-      "theoretical_price": 0.0014,
-      "iv": 0.2283,
-      "num_trades": 3,
-      "financial_volume": 156.0,
-      "has_market_maker": false,
-      "is_real_b3_ticker": true,
-      "greeks": {
-        "delta": 0.0065,
-        "gamma": 0.0259,
-        "theta_du": -0.0006,
-        "vega": 0.0557,
-        "rho": 0.0037
+        "delta": 0.0457,
+        "gamma": 0.1512,
+        "theta_du": -0.0035,
+        "vega": 0.2943,
+        "rho": 0.0261
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33431,20 +33427,20 @@
       "strike": 8.77,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 1.22,
-      "theoretical_price": 0.3891,
+      "theoretical_price": 0.377,
       "iv": 0.4461,
       "num_trades": 47,
       "financial_volume": 7804.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.6068,
-        "gamma": 0.5126,
-        "theta_du": -0.019,
-        "vega": 0.6468,
-        "rho": 0.179
+        "delta": 0.5965,
+        "gamma": 0.5173,
+        "theta_du": -0.0191,
+        "vega": 0.6498,
+        "rho": 0.1757
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33459,20 +33455,20 @@
       "strike": 9.17,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 0.92,
-      "theoretical_price": 0.1925,
+      "theoretical_price": 0.1848,
       "iv": 0.4306,
       "num_trades": 5,
       "financial_volume": 23000.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.3934,
-        "gamma": 0.531,
-        "theta_du": -0.0175,
-        "vega": 0.6469,
-        "rho": 0.1182
+        "delta": 0.3828,
+        "gamma": 0.5281,
+        "theta_du": -0.0173,
+        "vega": 0.6404,
+        "rho": 0.1148
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33487,20 +33483,20 @@
       "strike": 9.37,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 0.8,
-      "theoretical_price": 0.1336,
+      "theoretical_price": 0.1277,
       "iv": 0.4369,
       "num_trades": 10,
       "financial_volume": 9869.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.2992,
-        "gamma": 0.4726,
-        "theta_du": -0.0157,
-        "vega": 0.5841,
-        "rho": 0.0903
+        "delta": 0.2898,
+        "gamma": 0.4668,
+        "theta_du": -0.0154,
+        "vega": 0.5743,
+        "rho": 0.0874
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33515,20 +33511,20 @@
       "strike": 9.57,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 0.67,
-      "theoretical_price": 0.0815,
+      "theoretical_price": 0.0774,
       "iv": 0.4244,
       "num_trades": 33,
       "financial_volume": 27862.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.2096,
-        "gamma": 0.4033,
-        "theta_du": -0.0123,
-        "vega": 0.4842,
-        "rho": 0.0637
+        "delta": 0.2016,
+        "gamma": 0.395,
+        "theta_du": -0.012,
+        "vega": 0.4721,
+        "rho": 0.0612
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33543,20 +33539,20 @@
       "strike": 9.77,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 0.61,
-      "theoretical_price": 0.0648,
+      "theoretical_price": 0.0615,
       "iv": 0.46,
       "num_trades": 52,
       "financial_volume": 32417.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.1643,
-        "gamma": 0.32,
-        "theta_du": -0.0113,
-        "vega": 0.4164,
-        "rho": 0.0499
+        "delta": 0.158,
+        "gamma": 0.3126,
+        "theta_du": -0.0109,
+        "vega": 0.4049,
+        "rho": 0.0479
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33571,20 +33567,20 @@
       "strike": 10.57,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 0.31,
-      "theoretical_price": 0.0093,
+      "theoretical_price": 0.0087,
       "iv": 0.4652,
       "num_trades": 17,
       "financial_volume": 8930.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0314,
-        "gamma": 0.0904,
-        "theta_du": -0.0029,
-        "vega": 0.1189,
-        "rho": 0.0097
+        "delta": 0.0297,
+        "gamma": 0.0863,
+        "theta_du": -0.0028,
+        "vega": 0.1131,
+        "rho": 0.0091
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33599,20 +33595,20 @@
       "strike": 11.07,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 0.2,
-      "theoretical_price": 0.0026,
+      "theoretical_price": 0.0024,
       "iv": 0.4747,
       "num_trades": 24,
       "financial_volume": 19764.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0097,
-        "gamma": 0.0326,
+        "delta": 0.0091,
+        "gamma": 0.0308,
         "theta_du": -0.001,
-        "vega": 0.0438,
-        "rho": 0.003
+        "vega": 0.0412,
+        "rho": 0.0028
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -33627,7 +33623,7 @@
       "strike": 11.82,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 8.9,
+      "spot_price": 8.88,
       "market_price": 0.11,
       "theoretical_price": 0.0004,
       "iv": 0.5013,
@@ -33636,11 +33632,11 @@
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0019,
-        "gamma": 0.0071,
+        "delta": 0.0017,
+        "gamma": 0.0066,
         "theta_du": -0.0002,
-        "vega": 0.01,
-        "rho": 0.0006
+        "vega": 0.0093,
+        "rho": 0.0005
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34383,20 +34379,20 @@
       "strike": 2.66,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.21,
-      "theoretical_price": 0.3273,
+      "theoretical_price": 0.3191,
       "iv": 0.6336,
       "num_trades": 46,
       "financial_volume": 3143.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.8248,
-        "gamma": 0.7327,
-        "theta_du": -0.0062,
-        "vega": 0.1433,
-        "rho": 0.0749
+        "delta": 0.8174,
+        "gamma": 0.7547,
+        "theta_du": -0.0063,
+        "vega": 0.1466,
+        "rho": 0.0741
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34411,20 +34407,20 @@
       "strike": 2.71,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.18,
-      "theoretical_price": 0.2849,
+      "theoretical_price": 0.2771,
       "iv": 0.6085,
       "num_trades": 243,
       "financial_volume": 14852.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.7898,
-        "gamma": 0.853,
-        "theta_du": -0.0065,
-        "vega": 0.1602,
-        "rho": 0.0727
+        "delta": 0.7811,
+        "gamma": 0.8762,
+        "theta_du": -0.0066,
+        "vega": 0.1635,
+        "rho": 0.0718
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34439,20 +34435,20 @@
       "strike": 2.76,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.17,
-      "theoretical_price": 0.254,
+      "theoretical_price": 0.2467,
       "iv": 0.6378,
       "num_trades": 3,
       "financial_volume": 4170.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.7331,
-        "gamma": 0.9275,
-        "theta_du": -0.0076,
-        "vega": 0.1826,
-        "rho": 0.0679
+        "delta": 0.7238,
+        "gamma": 0.9468,
+        "theta_du": -0.0077,
+        "vega": 0.1852,
+        "rho": 0.0669
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34467,20 +34463,20 @@
       "strike": 2.81,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.17,
-      "theoretical_price": 0.2318,
+      "theoretical_price": 0.2251,
       "iv": 0.6927,
       "num_trades": 4,
       "financial_volume": 3918.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.6721,
-        "gamma": 0.9385,
-        "theta_du": -0.0088,
-        "vega": 0.2007,
-        "rho": 0.0623
+        "delta": 0.6627,
+        "gamma": 0.9524,
+        "theta_du": -0.0089,
+        "vega": 0.2023,
+        "rho": 0.0613
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34495,20 +34491,20 @@
       "strike": 2.96,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.12,
-      "theoretical_price": 0.1479,
+      "theoretical_price": 0.1428,
       "iv": 0.6816,
       "num_trades": 4,
       "financial_volume": 630.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.5188,
-        "gamma": 1.0522,
+        "delta": 0.5083,
+        "gamma": 1.0568,
         "theta_du": -0.0093,
-        "vega": 0.2214,
-        "rho": 0.0492
+        "vega": 0.2209,
+        "rho": 0.0481
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34523,20 +34519,20 @@
       "strike": 3.06,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.1,
-      "theoretical_price": 0.1097,
+      "theoretical_price": 0.1056,
       "iv": 0.6968,
       "num_trades": 28,
       "financial_volume": 3069.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.4195,
-        "gamma": 1.0094,
-        "theta_du": -0.0092,
-        "vega": 0.2171,
-        "rho": 0.0401
+        "delta": 0.4094,
+        "gamma": 1.0072,
+        "theta_du": -0.0091,
+        "vega": 0.2152,
+        "rho": 0.0391
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34551,20 +34547,20 @@
       "strike": 3.16,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.08,
-      "theoretical_price": 0.0778,
+      "theoretical_price": 0.0746,
       "iv": 0.6983,
       "num_trades": 18,
       "financial_volume": 1746.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.3277,
-        "gamma": 0.9308,
-        "theta_du": -0.0084,
-        "vega": 0.2007,
-        "rho": 0.0316
+        "delta": 0.3184,
+        "gamma": 0.923,
+        "theta_du": -0.0082,
+        "vega": 0.1976,
+        "rho": 0.0307
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34579,20 +34575,20 @@
       "strike": 3.26,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 2.94,
+      "spot_price": 2.93,
       "market_price": 0.05,
-      "theoretical_price": 0.0438,
+      "theoretical_price": 0.0416,
       "iv": 0.6415,
       "num_trades": 5,
       "financial_volume": 49.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.2255,
-        "gamma": 0.8424,
-        "theta_du": -0.0063,
-        "vega": 0.1668,
-        "rho": 0.0221
+        "delta": 0.2171,
+        "gamma": 0.8272,
+        "theta_du": -0.0061,
+        "vega": 0.1627,
+        "rho": 0.0212
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34607,20 +34603,20 @@
       "strike": 67.84,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 1.66,
-      "theoretical_price": 6.8617,
+      "theoretical_price": 6.6713,
       "iv": 0.5082,
       "num_trades": 3,
       "financial_volume": 500.4,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.8321,
-        "gamma": 0.0355,
-        "theta_du": -0.1273,
-        "vega": 3.4981,
-        "rho": 1.946
+        "delta": 0.8238,
+        "gamma": 0.0367,
+        "theta_du": -0.13,
+        "vega": 3.5962,
+        "rho": 1.9242
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34635,20 +34631,20 @@
       "strike": 69.34,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 5.41,
-      "theoretical_price": 6.1188,
+      "theoretical_price": 5.9501,
       "iv": 0.6018,
       "num_trades": 9,
       "financial_volume": 16070.5,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.7379,
-        "gamma": 0.0388,
-        "theta_du": -0.1796,
-        "vega": 4.5386,
-        "rho": 1.7244
+        "delta": 0.7288,
+        "gamma": 0.0396,
+        "theta_du": -0.1816,
+        "vega": 4.6026,
+        "rho": 1.7007
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34663,20 +34659,20 @@
       "strike": 72.84,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 1.9,
-      "theoretical_price": 2.6611,
+      "theoretical_price": 2.5228,
       "iv": 0.3612,
       "num_trades": 13,
       "financial_volume": 1252.5,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.6099,
-        "gamma": 0.0762,
-        "theta_du": -0.1319,
-        "vega": 5.3465,
-        "rho": 1.5109
+        "delta": 0.5922,
+        "gamma": 0.0774,
+        "theta_du": -0.1322,
+        "vega": 5.3927,
+        "rho": 1.4644
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34691,20 +34687,20 @@
       "strike": 75.84,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 2.22,
-      "theoretical_price": 2.0619,
+      "theoretical_price": 1.9664,
       "iv": 0.5082,
       "num_trades": 5,
       "financial_volume": 684.5,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.4215,
-        "gamma": 0.0552,
-        "theta_du": -0.1727,
-        "vega": 5.4506,
-        "rho": 1.0361
+        "delta": 0.4088,
+        "gamma": 0.055,
+        "theta_du": -0.1705,
+        "vega": 5.3959,
+        "rho": 1.0028
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34712,23 +34708,47 @@
       }
     },
     {
-      "symbol": "JBSSL847",
+      "symbol": "JBSSL844",
       "underlying_ticker": "JBSS3",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 84.7,
+      "strike": 84.4,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 0.28,
-      "theoretical_price": 0.2796,
+      "theoretical_price": 0.2814,
       "iv": 0.5082,
       "greeks": {
-        "delta": 0.0887,
-        "gamma": 0.0227,
-        "theta_du": -0.0641,
-        "vega": 2.2392,
-        "rho": 0.2237
+        "delta": 0.0895,
+        "gamma": 0.0229,
+        "theta_du": -0.0643,
+        "vega": 2.2455,
+        "rho": 0.2248
+      },
+      "actuarial_checks": {
+        "intrinsic_bound_ok": true,
+        "parity_violation_brl": 0.0
+      }
+    },
+    {
+      "symbol": "JBSSL860",
+      "underlying_ticker": "JBSS3",
+      "type": "CALL",
+      "style": "EUROPEAN",
+      "strike": 86.0,
+      "maturity_date": "2026-12-18",
+      "du": 9,
+      "spot_price": 73.5,
+      "market_price": 0.18,
+      "theoretical_price": 0.1821,
+      "iv": 0.5082,
+      "greeks": {
+        "delta": 0.0618,
+        "gamma": 0.0173,
+        "theta_du": -0.0475,
+        "vega": 1.6939,
+        "rho": 0.1558
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34743,20 +34763,20 @@
       "strike": 86.84,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 0.23,
-      "theoretical_price": 0.0569,
+      "theoretical_price": 0.0511,
       "iv": 0.4245,
       "num_trades": 3,
       "financial_volume": 5.9,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.026,
-        "gamma": 0.0102,
-        "theta_du": -0.0189,
-        "vega": 0.8418,
-        "rho": 0.0665
+        "delta": 0.0237,
+        "gamma": 0.0095,
+        "theta_du": -0.0174,
+        "vega": 0.7774,
+        "rho": 0.0605
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34764,23 +34784,23 @@
       }
     },
     {
-      "symbol": "JBSSL878",
+      "symbol": "JBSSL875",
       "underlying_ticker": "JBSS3",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 87.8,
+      "strike": 87.5,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 0.12,
-      "theoretical_price": 0.1183,
+      "theoretical_price": 0.1188,
       "iv": 0.5082,
       "greeks": {
-        "delta": 0.0425,
-        "gamma": 0.0128,
-        "theta_du": -0.0346,
-        "vega": 1.2604,
-        "rho": 0.1076
+        "delta": 0.0427,
+        "gamma": 0.0129,
+        "theta_du": -0.0347,
+        "vega": 1.2632,
+        "rho": 0.108
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34795,20 +34815,20 @@
       "strike": 105.84,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 73.73,
+      "spot_price": 73.5,
       "market_price": 0.08,
-      "theoretical_price": 0.002,
+      "theoretical_price": 0.0018,
       "iv": 0.5946,
       "num_trades": 1,
       "financial_volume": 160.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0009,
-        "gamma": 0.0004,
-        "theta_du": -0.0011,
-        "vega": 0.0427,
-        "rho": 0.0023
+        "delta": 0.0008,
+        "gamma": 0.0003,
+        "theta_du": -0.001,
+        "vega": 0.039,
+        "rho": 0.0021
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35155,20 +35175,20 @@
       "strike": 45.03,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 7.06,
-      "theoretical_price": 4.5133,
+      "theoretical_price": 4.522,
       "iv": 0.4279,
       "num_trades": 3,
       "financial_volume": 17782.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.8779,
-        "gamma": 0.051,
-        "theta_du": -0.0642,
-        "vega": 1.8786,
-        "rho": 1.378
+        "delta": 0.8784,
+        "gamma": 0.0509,
+        "theta_du": -0.0641,
+        "vega": 1.8734,
+        "rho": 1.3789
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35183,20 +35203,20 @@
       "strike": 48.03,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 4.68,
-      "theoretical_price": 2.1879,
+      "theoretical_price": 2.1944,
       "iv": 0.3998,
       "num_trades": 6,
       "financial_volume": 6367.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.6507,
-        "gamma": 0.0998,
+        "delta": 0.6517,
+        "gamma": 0.0997,
         "theta_du": -0.0935,
-        "vega": 3.4338,
-        "rho": 1.0626
+        "vega": 3.4309,
+        "rho": 1.0644
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35211,20 +35231,20 @@
       "strike": 49.28,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 3.68,
-      "theoretical_price": 1.3761,
+      "theoretical_price": 1.3813,
       "iv": 0.3673,
       "num_trades": 36,
       "financial_volume": 252712.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.5179,
-        "gamma": 0.117,
+        "delta": 0.5191,
+        "gamma": 0.1169,
         "theta_du": -0.0899,
-        "vega": 3.6973,
-        "rho": 0.8588
+        "vega": 3.6976,
+        "rho": 0.8609
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35239,20 +35259,20 @@
       "strike": 50.28,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 2.87,
-      "theoretical_price": 0.8199,
+      "theoretical_price": 0.8238,
       "iv": 0.3323,
       "num_trades": 81,
       "financial_volume": 296835.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.3908,
-        "gamma": 0.1245,
-        "theta_du": -0.0766,
-        "vega": 3.5615,
-        "rho": 0.6558
+        "delta": 0.392,
+        "gamma": 0.1246,
+        "theta_du": -0.0767,
+        "vega": 3.5654,
+        "rho": 0.658
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35267,20 +35287,20 @@
       "strike": 51.28,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 2.38,
-      "theoretical_price": 0.532,
+      "theoretical_price": 0.5348,
       "iv": 0.339,
       "num_trades": 141,
       "financial_volume": 411346.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.2816,
-        "gamma": 0.1074,
-        "theta_du": -0.0665,
-        "vega": 3.1317,
-        "rho": 0.4748
+        "delta": 0.2827,
+        "gamma": 0.1075,
+        "theta_du": -0.0666,
+        "vega": 3.1381,
+        "rho": 0.4767
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35295,20 +35315,20 @@
       "strike": 53.28,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 1.45,
-      "theoretical_price": 0.1592,
+      "theoretical_price": 0.1603,
       "iv": 0.3271,
       "num_trades": 68,
       "financial_volume": 352626.0,
       "has_market_maker": true,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.1112,
-        "gamma": 0.0625,
-        "theta_du": -0.0337,
-        "vega": 1.7582,
-        "rho": 0.1893
+        "delta": 0.1118,
+        "gamma": 0.0627,
+        "theta_du": -0.0339,
+        "vega": 1.7656,
+        "rho": 0.1904
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35323,20 +35343,20 @@
       "strike": 54.28,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 1.14,
-      "theoretical_price": 0.0858,
+      "theoretical_price": 0.0865,
       "iv": 0.3297,
       "num_trades": 50,
       "financial_volume": 32703.0,
       "has_market_maker": false,
       "is_real_b3_ticker": true,
       "greeks": {
-        "delta": 0.0657,
-        "gamma": 0.0418,
-        "theta_du": -0.0221,
-        "vega": 1.1863,
-        "rho": 0.1121
+        "delta": 0.0661,
+        "gamma": 0.042,
+        "theta_du": -0.0223,
+        "vega": 1.1924,
+        "rho": 0.1129
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35351,9 +35371,9 @@
       "strike": 59.78,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 0.26,
-      "theoretical_price": 0.0015,
+      "theoretical_price": 0.0016,
       "iv": 0.344,
       "num_trades": 33,
       "financial_volume": 7972.0,
@@ -35363,8 +35383,8 @@
         "delta": 0.0017,
         "gamma": 0.0017,
         "theta_du": -0.0008,
-        "vega": 0.0509,
-        "rho": 0.0029
+        "vega": 0.0514,
+        "rho": 0.003
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -35379,7 +35399,7 @@
       "strike": 60.78,
       "maturity_date": "2026-12-18",
       "du": 9,
-      "spot_price": 49.09,
+      "spot_price": 49.1,
       "market_price": 0.23,
       "theoretical_price": 0.0011,
       "iv": 0.3607,
@@ -35391,7 +35411,7 @@
         "delta": 0.0012,
         "gamma": 0.0012,
         "theta_du": -0.0006,
-        "vega": 0.0372,
+        "vega": 0.0376,
         "rho": 0.0021
       },
       "actuarial_checks": {
