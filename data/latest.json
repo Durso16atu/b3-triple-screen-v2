@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schema_version": "2.0.0",
-    "generated_at_utc": "2026-12-16T21:45:02.317685+00:00",
-    "generated_at": "2026-12-16T18:45:02.317682-03:00",
+    "generated_at_utc": "2026-12-17T12:00:04.366895+00:00",
+    "generated_at": "2026-12-17T09:00:04.366891-03:00",
     "session_date": "2026-12-16",
     "business_date": "2026-12-16",
     "data_source": "yfinance",
@@ -15,7 +15,7 @@
     "cdi_rate_annual": 0.1365,
     "workdays_per_year": 252,
     "engine_version": "2.0.0",
-    "checksum": "1364504bddd56bc233f57d1ba1010598d5dac6c4160a0178d0b27ac03ea2ecf6",
+    "checksum": "e305118772bc2d3322f6bd63ea4c3f83495e82f076d577be20f38d344fbf877c",
     "active_maturity": {
       "maturity_date": "2027-01-15",
       "days_to_maturity_du": 18,
@@ -30,12 +30,12 @@
       "spot_price": 38.91,
       "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
-      "suporte_fibonacci": 38.75,
+      "suporte_fibonacci": 38.73,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 4.68,
-      "stoch_d": 11.85,
+      "stoch_k": 4.81,
+      "stoch_d": 11.9,
       "force_ema2": -19186747.7,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
@@ -988,15 +988,15 @@
           "date": "2026-12-16",
           "open": 39.42,
           "high": 39.67,
-          "low": 38.75,
+          "low": 38.73,
           "close": 38.91,
           "ema13": 40.33,
           "mima17": 41.38,
           "mima72": 46.39,
           "mima144": 43.55,
           "mima305": 38.43,
-          "pv_support": 53.94,
-          "pc_resist": 42.89,
+          "pv_support": 53.93,
+          "pc_resist": 42.87,
           "smart_upper": 39.37,
           "smart_lower": 39.37
         }
@@ -1009,21 +1009,21 @@
         "santo_72_state": "BAIXA",
         "santo_305_state": "NEUTRO",
         "pv_pc_rule": "PC_PROIBIDO_COMPRAR",
-        "caiu_comprou_72": 53.94,
-        "levantou_cortou_72": 42.89,
+        "caiu_comprou_72": 53.93,
+        "levantou_cortou_72": 42.87,
         "smart_ma_upper": 39.37,
         "smart_ma_lower": 39.37,
         "psbanda_state": "VENDA",
         "difusor_state": "BAIXA",
         "phibo_direction": "BAIXA",
-        "phibo_swing_low": 38.75,
+        "phibo_swing_low": 38.73,
         "phibo_swing_high": 58.07,
-        "phibo_618": 46.13,
-        "phibo_100": 38.75,
-        "phibo_1618": 26.81,
+        "phibo_618": 46.12,
+        "phibo_100": 38.73,
+        "phibo_1618": 26.78,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "VALE3",
@@ -2023,20 +2023,20 @@
         "phibo_1618": 37.07,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "ITUB4",
       "spot_price": 37.97,
       "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
-      "suporte_fibonacci": 37.39,
+      "suporte_fibonacci": 37.42,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 2.92,
-      "stoch_d": 3.47,
-      "force_ema2": 7193428.93,
+      "stoch_k": 2.8,
+      "stoch_d": 3.43,
+      "force_ema2": 7199428.94,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
       "ohlc_history": [
@@ -2988,15 +2988,15 @@
           "date": "2026-12-16",
           "open": 37.77,
           "high": 38.12,
-          "low": 37.39,
+          "low": 37.42,
           "close": 37.97,
           "ema13": 39.3,
           "mima17": 39.91,
           "mima72": 43.37,
           "mima144": 43.86,
           "mima305": 40.19,
-          "pv_support": 47.93,
-          "pc_resist": 40.26,
+          "pv_support": 47.94,
+          "pc_resist": 40.28,
           "smart_upper": 37.97,
           "smart_lower": 37.97
         }
@@ -3009,21 +3009,21 @@
         "santo_72_state": "BAIXA",
         "santo_305_state": "NEUTRO",
         "pv_pc_rule": "PC_PROIBIDO_COMPRAR",
-        "caiu_comprou_72": 47.93,
-        "levantou_cortou_72": 40.26,
+        "caiu_comprou_72": 47.94,
+        "levantou_cortou_72": 40.28,
         "smart_ma_upper": 37.97,
         "smart_ma_lower": 37.97,
         "psbanda_state": "VENDA",
         "difusor_state": "BAIXA",
         "phibo_direction": "BAIXA",
-        "phibo_swing_low": 37.39,
+        "phibo_swing_low": 37.42,
         "phibo_swing_high": 50.81,
-        "phibo_618": 42.51,
-        "phibo_100": 37.39,
-        "phibo_1618": 29.1,
+        "phibo_618": 42.53,
+        "phibo_100": 37.42,
+        "phibo_1618": 29.15,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "BBDC4",
@@ -4023,7 +4023,7 @@
         "phibo_1618": 7.75,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "BBAS3",
@@ -5023,7 +5023,7 @@
         "phibo_1618": 5.89,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "B3SA3",
@@ -6023,7 +6023,7 @@
         "phibo_1618": 4.14,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "ITSA4",
@@ -7023,7 +7023,7 @@
         "phibo_1618": 9.54,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "BBSE3",
@@ -8023,7 +8023,7 @@
         "phibo_1618": 28.47,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "SANB11",
@@ -9023,7 +9023,7 @@
         "phibo_1618": 19.73,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "BPAC11",
@@ -10023,7 +10023,7 @@
         "phibo_1618": 26.62,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "PETR3",
@@ -11023,7 +11023,7 @@
         "phibo_1618": 30.45,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "PRIO3",
@@ -12023,7 +12023,7 @@
         "phibo_1618": 41.09,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "GGBR4",
@@ -13023,7 +13023,7 @@
         "phibo_1618": 31.56,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "CSNA3",
@@ -14023,7 +14023,7 @@
         "phibo_1618": 0.01,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "USIM5",
@@ -15023,7 +15023,7 @@
         "phibo_1618": 2.09,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "SUZB3",
@@ -16023,7 +16023,7 @@
         "phibo_1618": 65.14,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "ELET3",
@@ -17023,7 +17023,7 @@
         "phibo_1618": 34.88,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "CMIG4",
@@ -18023,7 +18023,7 @@
         "phibo_1618": 8.33,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "ABEV3",
@@ -19023,7 +19023,7 @@
         "phibo_1618": 12.71,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "MGLU3",
@@ -20023,7 +20023,7 @@
         "phibo_1618": 19.65,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "LREN3",
@@ -21023,7 +21023,7 @@
         "phibo_1618": 4.5,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "NTCO3",
@@ -22023,14 +22023,14 @@
         "phibo_1618": 13.0,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "RAIZ4",
-      "spot_price": 14.4,
+      "spot_price": 13.9,
       "trend_signal": "NEUTRO",
       "phase": "AGUARDANDO",
-      "suporte_fibonacci": 14.4,
+      "suporte_fibonacci": 13.81,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
@@ -22038,24 +22038,8 @@
       "stoch_d": null,
       "force_ema2": null,
       "wave_daily": "NEUTRO",
-      "diagnostic_reason": "S\u00e9rie hist\u00f3rica insuficiente: requer >= 35 semanas fechadas para aquecimento do MACD (obtidas: 22).; DEFASAGEM_OHLC: ultimo candle 2026-12-15 anterior a sessao 2026-12-16",
+      "diagnostic_reason": "S\u00e9rie hist\u00f3rica insuficiente: requer >= 35 semanas fechadas para aquecimento do MACD (obtidas: 22).",
       "ohlc_history": [
-        {
-          "date": "2026-09-18",
-          "open": 0.27,
-          "high": 0.28,
-          "low": 0.26,
-          "close": 0.26,
-          "ema13": 0.27,
-          "mima17": 0.26,
-          "mima72": 0.27,
-          "mima144": 0.28,
-          "mima305": 0.28,
-          "pv_support": 0.29,
-          "pc_resist": 0.23,
-          "smart_upper": 0.27,
-          "smart_lower": 0.27
-        },
         {
           "date": "2026-09-21",
           "open": 0.26,
@@ -22999,6 +22983,22 @@
           "pc_resist": 6.04,
           "smart_upper": 16.25,
           "smart_lower": 16.25
+        },
+        {
+          "date": "2026-12-16",
+          "open": 14.61,
+          "high": 15.39,
+          "low": 13.81,
+          "close": 13.9,
+          "ema13": 15.81,
+          "mima17": 17.66,
+          "mima72": 8.4,
+          "mima144": 4.85,
+          "mima305": 2.58,
+          "pv_support": 21.61,
+          "pc_resist": 6.07,
+          "smart_upper": 14.61,
+          "smart_lower": 14.61
         }
       ],
       "phicube": {
@@ -23010,20 +23010,20 @@
         "santo_305_state": "ALTA",
         "pv_pc_rule": "NEUTRO",
         "caiu_comprou_72": 21.61,
-        "levantou_cortou_72": 6.04,
-        "smart_ma_upper": 16.25,
-        "smart_ma_lower": 16.25,
+        "levantou_cortou_72": 6.07,
+        "smart_ma_upper": 14.61,
+        "smart_ma_lower": 14.61,
         "psbanda_state": "NEUTRO",
         "difusor_state": "ALTA",
         "phibo_direction": "ALTA",
-        "phibo_swing_low": 0.22,
+        "phibo_swing_low": 0.25,
         "phibo_swing_high": 27.43,
-        "phibo_618": 17.04,
+        "phibo_618": 17.05,
         "phibo_100": 27.43,
-        "phibo_1618": 44.25,
+        "phibo_1618": 44.23,
         "confluence_verdict": "FORTE_COMPRA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "RENT3",
@@ -24023,7 +24023,7 @@
         "phibo_1618": 8.5,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "VAMO3",
@@ -25023,7 +25023,7 @@
         "phibo_1618": 0.01,
         "confluence_verdict": "VENDA"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "JBSS3",
@@ -26023,7 +26023,7 @@
         "phibo_1618": 94.82,
         "confluence_verdict": "COMPRA_PULLBACK"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "BOVA11",
@@ -27023,19 +27023,19 @@
         "phibo_1618": 98.59,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     },
     {
       "ticker": "WEGE3",
       "spot_price": 46.67,
       "trend_signal": "BAIXA",
       "phase": "AGUARDANDO",
-      "suporte_fibonacci": 46.27,
+      "suporte_fibonacci": 46.28,
       "gatilho_entrada": null,
       "stop_loss": null,
       "alvo_2r": null,
-      "stoch_k": 3.67,
-      "stoch_d": 2.8,
+      "stoch_k": 3.62,
+      "stoch_d": 2.78,
       "force_ema2": -943784.27,
       "wave_daily": "NEUTRO",
       "diagnostic_reason": null,
@@ -27988,7 +27988,7 @@
           "date": "2026-12-16",
           "open": 46.77,
           "high": 46.97,
-          "low": 46.27,
+          "low": 46.28,
           "close": 46.67,
           "ema13": 48.17,
           "mima17": 48.95,
@@ -28023,7 +28023,7 @@
         "phibo_1618": 60.13,
         "confluence_verdict": "NEUTRO"
       },
-      "updated_at": "2026-12-16T18:45:02.317682-03:00"
+      "updated_at": "2026-12-17T09:00:04.366891-03:00"
     }
   ],
   "options": [
@@ -34128,23 +34128,23 @@
       }
     },
     {
-      "symbol": "RAIZA132",
+      "symbol": "RAIZA128",
       "underlying_ticker": "RAIZ4",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 13.2,
+      "strike": 12.8,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
-      "market_price": 1.75,
-      "theoretical_price": 1.7527,
+      "spot_price": 13.9,
+      "market_price": 1.65,
+      "theoretical_price": 1.6528,
       "iv": 0.65,
       "greeks": {
-        "delta": 0.739,
-        "gamma": 0.1299,
-        "theta_du": -0.0274,
-        "vega": 1.2507,
-        "rho": 0.635
+        "delta": 0.7304,
+        "gamma": 0.1368,
+        "theta_du": -0.0267,
+        "vega": 1.2274,
+        "rho": 0.6071
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34152,23 +34152,23 @@
       }
     },
     {
-      "symbol": "RAIZA138",
+      "symbol": "RAIZA133",
       "underlying_ticker": "RAIZ4",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 13.8,
+      "strike": 13.3,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
-      "market_price": 1.38,
-      "theoretical_price": 1.377,
+      "spot_price": 13.9,
+      "market_price": 1.34,
+      "theoretical_price": 1.3413,
       "iv": 0.65,
       "greeks": {
-        "delta": 0.6497,
-        "gamma": 0.1481,
-        "theta_du": -0.0302,
-        "vega": 1.426,
-        "rho": 0.5699
+        "delta": 0.653,
+        "gamma": 0.1529,
+        "theta_du": -0.029,
+        "vega": 1.3716,
+        "rho": 0.5525
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34176,23 +34176,47 @@
       }
     },
     {
-      "symbol": "RAIZA144",
+      "symbol": "RAIZA139",
       "underlying_ticker": "RAIZ4",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 14.4,
+      "strike": 13.9,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
-      "market_price": 1.06,
-      "theoretical_price": 1.0591,
+      "spot_price": 13.9,
+      "market_price": 1.02,
+      "theoretical_price": 1.0223,
       "iv": 0.65,
       "greeks": {
         "delta": 0.5555,
-        "gamma": 0.1579,
-        "theta_du": -0.0314,
-        "vega": 1.5205,
-        "rho": 0.4957
+        "gamma": 0.1636,
+        "theta_du": -0.0303,
+        "vega": 1.4677,
+        "rho": 0.4785
+      },
+      "actuarial_checks": {
+        "intrinsic_bound_ok": true,
+        "parity_violation_brl": 0.0
+      }
+    },
+    {
+      "symbol": "RAIZA145",
+      "underlying_ticker": "RAIZ4",
+      "type": "CALL",
+      "style": "EUROPEAN",
+      "strike": 14.5,
+      "maturity_date": "2027-01-15",
+      "du": 18,
+      "spot_price": 13.9,
+      "market_price": 0.76,
+      "theoretical_price": 0.762,
+      "iv": 0.65,
+      "greeks": {
+        "delta": 0.4587,
+        "gamma": 0.1643,
+        "theta_du": -0.0298,
+        "vega": 1.4741,
+        "rho": 0.401
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34207,16 +34231,16 @@
       "strike": 15.0,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
-      "market_price": 0.8,
-      "theoretical_price": 0.7978,
+      "spot_price": 13.9,
+      "market_price": 0.59,
+      "theoretical_price": 0.5867,
       "iv": 0.65,
       "greeks": {
-        "delta": 0.462,
-        "gamma": 0.1588,
-        "theta_du": -0.0309,
-        "vega": 1.5284,
-        "rho": 0.4182
+        "delta": 0.3825,
+        "gamma": 0.158,
+        "theta_du": -0.0283,
+        "vega": 1.4173,
+        "rho": 0.3379
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34231,16 +34255,16 @@
       "strike": 15.6,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
-      "market_price": 0.59,
-      "theoretical_price": 0.5889,
+      "spot_price": 13.9,
+      "market_price": 0.42,
+      "theoretical_price": 0.4206,
       "iv": 0.65,
       "greeks": {
-        "delta": 0.374,
-        "gamma": 0.1515,
-        "theta_du": -0.029,
-        "vega": 1.4581,
-        "rho": 0.3426
+        "delta": 0.2999,
+        "gamma": 0.144,
+        "theta_du": -0.0254,
+        "vega": 1.2914,
+        "rho": 0.2677
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34255,16 +34279,16 @@
       "strike": 16.1,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
-      "market_price": 0.45,
-      "theoretical_price": 0.4507,
+      "spot_price": 13.9,
+      "market_price": 0.31,
+      "theoretical_price": 0.314,
       "iv": 0.65,
       "greeks": {
-        "delta": 0.3075,
-        "gamma": 0.1405,
-        "theta_du": -0.0266,
-        "vega": 1.353,
-        "rho": 0.2841
+        "delta": 0.24,
+        "gamma": 0.1287,
+        "theta_du": -0.0224,
+        "vega": 1.1549,
+        "rho": 0.2159
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34279,40 +34303,16 @@
       "strike": 16.7,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
-      "market_price": 0.32,
-      "theoretical_price": 0.3214,
-      "iv": 0.65,
-      "greeks": {
-        "delta": 0.2378,
-        "gamma": 0.1236,
-        "theta_du": -0.0231,
-        "vega": 1.1903,
-        "rho": 0.2216
-      },
-      "actuarial_checks": {
-        "intrinsic_bound_ok": true,
-        "parity_violation_brl": 0.0
-      }
-    },
-    {
-      "symbol": "RAIZA173",
-      "underlying_ticker": "RAIZ4",
-      "type": "CALL",
-      "style": "EUROPEAN",
-      "strike": 17.3,
-      "maturity_date": "2027-01-15",
-      "du": 18,
-      "spot_price": 14.4,
-      "market_price": 0.23,
-      "theoretical_price": 0.2253,
+      "spot_price": 13.9,
+      "market_price": 0.22,
+      "theoretical_price": 0.2174,
       "iv": 0.65,
       "greeks": {
         "delta": 0.1796,
-        "gamma": 0.1048,
-        "theta_du": -0.0194,
-        "vega": 1.0086,
-        "rho": 0.1687
+        "gamma": 0.1085,
+        "theta_du": -0.0187,
+        "vega": 0.9734,
+        "rho": 0.1628
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34320,23 +34320,23 @@
       }
     },
     {
-      "symbol": "RAIZA179",
+      "symbol": "RAIZA172",
       "underlying_ticker": "RAIZ4",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 17.9,
+      "strike": 17.2,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
+      "spot_price": 13.9,
       "market_price": 0.16,
-      "theoretical_price": 0.1554,
+      "theoretical_price": 0.1579,
       "iv": 0.65,
       "greeks": {
-        "delta": 0.1329,
-        "gamma": 0.0858,
-        "theta_du": -0.0157,
-        "vega": 0.8265,
-        "rho": 0.1256
+        "delta": 0.1386,
+        "gamma": 0.0915,
+        "theta_du": -0.0156,
+        "vega": 0.8211,
+        "rho": 0.1263
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
@@ -34344,23 +34344,23 @@
       }
     },
     {
-      "symbol": "RAIZA181",
+      "symbol": "RAIZA174",
       "underlying_ticker": "RAIZ4",
       "type": "CALL",
       "style": "EUROPEAN",
-      "strike": 18.1,
+      "strike": 17.4,
       "maturity_date": "2027-01-15",
       "du": 18,
-      "spot_price": 14.4,
+      "spot_price": 13.9,
       "market_price": 0.14,
-      "theoretical_price": 0.1369,
+      "theoretical_price": 0.1385,
       "iv": 0.65,
       "greeks": {
-        "delta": 0.1196,
-        "gamma": 0.0798,
-        "theta_du": -0.0145,
-        "vega": 0.7681,
-        "rho": 0.1133
+        "delta": 0.1244,
+        "gamma": 0.085,
+        "theta_du": -0.0144,
+        "vega": 0.7621,
+        "rho": 0.1136
       },
       "actuarial_checks": {
         "intrinsic_bound_ok": true,
